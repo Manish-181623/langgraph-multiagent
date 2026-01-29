@@ -1,0 +1,74 @@
+[
+  {
+    "id": "6ea49eeb-804a-4717-a891-d1cb690df992",
+    "title": "Introduction to AI",
+    "filename": "ai_intro.txt",
+    "doc_type": "txt",
+    "content_length": 719,
+    "num_chunks": 2,
+    "uploaded_at": "2026-01-09T12:53:36.805053"
+  },
+  {
+    "id": "74656198-b1d8-4e42-a95e-2caa0f61f4b8",
+    "title": "Python Programming",
+    "filename": "python_guide.txt",
+    "doc_type": "txt",
+    "content_length": 421,
+    "num_chunks": 1,
+    "uploaded_at": "2026-01-09T12:53:36.853509"
+  },
+  {
+    "id": "b855c435-2d9f-48a5-a237-19288f7e9914",
+    "title": "Requirements",
+    "filename": "Technical Requirements – BidWriteGPT SaaS Platform.pdf",
+    "doc_type": "txt",
+    "content_length": 3520,
+    "num_chunks": 6,
+    "uploaded_at": "2026-01-09T13:02:53.549542"
+  },
+  {
+    "id": "6026363d-af08-41bd-839e-6bb613ca3cd1",
+    "title": "AWS",
+    "filename": "sample.pdf",
+    "doc_type": "txt",
+    "content_length": 27594,
+    "num_chunks": 40,
+    "uploaded_at": "2026-01-09T13:05:13.269904"
+  },
+  {
+    "id": "0e40f3cf-10c2-458f-878a-16ce725aa6dd",
+    "title": "AWS QNA",
+    "filename": "AWS_Interview_Questions.pdf",
+    "doc_type": "txt",
+    "content_length": 3069,
+    "num_chunks": 5,
+    "uploaded_at": "2026-01-09T13:55:53.989967"
+  },
+  {
+    "id": "fd747fce-33c7-4e88-bb8c-89c8da51c45f",
+    "title": "Threshold Test Doc",
+    "filename": "Threshold Test Doc",
+    "doc_type": "txt",
+    "content_length": 236,
+    "num_chunks": 1,
+    "uploaded_at": "2026-01-20T16:44:55.245631"
+  },
+  {
+    "id": "1978b89d-9698-4108-b270-9a4d8044a3d8",
+    "title": "Instruction 2026 28 final version PDF",
+    "filename": "Instruction 2026-28_final version PDF.pdf",
+    "doc_type": "txt",
+    "content_length": 32518,
+    "num_chunks": 11,
+    "uploaded_at": "2026-01-20T16:58:02.373824"
+  },
+  {
+    "id": "5eb628eb-7ce9-4469-8798-765dfafd891d",
+    "title": "Threshold Test Doc",
+    "filename": "Threshold Test Doc",
+    "doc_type": "txt",
+    "content_length": 236,
+    "num_chunks": 1,
+    "uploaded_at": "2026-01-20T17:39:03.460199"
+  }
+]

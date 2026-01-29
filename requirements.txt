@@ -1,0 +1,39 @@
+# requirements.txt
+# LangGraph and LangChain core
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-groq>=0.2.0
+langchain-community>=0.3.0
+
+# For web search
+duckduckgo-search>=4.0.0
+ddgs>=9.0.0
+
+# For RAG
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+rank-bm25>=0.2.2
+numpy>=1.24.0
+
+# For document processing
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+markdown>=3.5
+
+# Utilities
+python-dotenv>=1.0.0
+pyyaml>=6.0
+aiohttp>=3.9.0
+requests>=2.31.0
+
+# FastAPI and Streamlit
+fastapi>=0.104.0
+uvicorn>=0.24.0
+streamlit>=1.28.0
+pydantic>=2.5.0
+
+# Optional: for graph visualization
+# graphviz>=0.20.0
+# pygraphviz>=1.11
